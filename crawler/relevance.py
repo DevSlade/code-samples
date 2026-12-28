@@ -38,7 +38,7 @@ GENERIC = {stem(w) for w in "app apps software game games business online free w
 class Topic:
     """How on-topic a page or a link is. Rare topic words count for much more than common ones
     (in "roblox studio plugins", a page about Roblox matters; a Visual Studio plugins page doesn't).
-    AI keywords (related words) add a smaller bonus. A word mentioned only once (often in a menu)
+    Related words add a smaller bonus. A word mentioned only once (often in a menu)
     counts half."""
 
     def __init__(self, query):

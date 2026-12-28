@@ -1,6 +1,6 @@
 # code-samples
 
-Four small pieces of bigger tools I've directed. The full tools are private, but these show how they think.
+Four pieces of bigger tools I've built. The full versions are private.
 
 | Sample | From | What it shows |
 |---|---|---|
@@ -29,14 +29,6 @@ The demo runs every sample on made-up data. There are 11 tests.
 
 **Want to see more of one?** [Ask here](https://github.com/DevSlade/DevSlade/issues/new?template=code-request.yml) and tell me which.
 
-## How they were made
-
-I set the requirements, directed AI coding agents to build them, and tested the results.
-
-The tool opens with a short intro. On Windows, press any key to skip it. Set `NO_BANNER=1` to turn it off.
-
 ## License
 
-Copyright (c) 2026 James Stewart (DevSlade). All rights reserved. You're welcome to read it and try it, but not to reuse or sell it. See [LICENSE](LICENSE).
-
-More of my work: [jamesstewartdev.github.io](https://jamesstewartdev.github.io/)
+© 2026 James Stewart. All rights reserved. You can read it and try it, but please don't reuse or sell it. See [LICENSE](LICENSE).
