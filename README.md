@@ -2,6 +2,8 @@
 
 Four pieces of bigger tools I've built. The full versions are private.
 
+![The demo cleaning captions, ranking rentals, scoring links and testing a forecast](img/demo.gif)
+
 | Sample | From | What it shows |
 |---|---|---|
 | [captions.py](transcripts/captions.py) | Video transcript library | Cleans up rolling captions, adds timestamps and makes search words safe |
