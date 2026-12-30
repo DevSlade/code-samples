@@ -1,4 +1,4 @@
-# Copyright (c) 2026 James Stewart (DevSlade). All rights reserved. See LICENSE.
+# Copyright (c) 2026 James Stewart (LogicalCapybara). All rights reserved. See LICENSE.
 """Test a forecast on seasons it has never seen. A sample from my data forecasting platform.
 
 The answers for the test year are taken out of the data before any maths happens. They go into a separate answer key

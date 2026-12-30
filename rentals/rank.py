@@ -1,4 +1,4 @@
-# Copyright (c) 2026 James Stewart (DevSlade). All rights reserved. See LICENSE.
+# Copyright (c) 2026 James Stewart (LogicalCapybara). All rights reserved. See LICENSE.
 """Merge rental listings and rank them by distance to work. A sample from my rental finder."""
 from __future__ import annotations
 

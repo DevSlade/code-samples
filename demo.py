@@ -1,4 +1,4 @@
-# Copyright (c) 2026 James Stewart (DevSlade). All rights reserved. See LICENSE.
+# Copyright (c) 2026 James Stewart (LogicalCapybara). All rights reserved. See LICENSE.
 """Run every sample on made-up data: python demo.py"""
 import banner
 from crawler.relevance import Topic, normalize

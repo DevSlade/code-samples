@@ -1,4 +1,4 @@
-# Copyright (c) 2026 James Stewart (DevSlade). All rights reserved. See LICENSE.
+# Copyright (c) 2026 James Stewart (LogicalCapybara). All rights reserved. See LICENSE.
 """Turn raw video captions into clean, timestamped text. A sample from my video transcript library."""
 import re
 from html import unescape

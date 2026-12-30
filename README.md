@@ -29,7 +29,7 @@ The demo runs every sample on made-up data. There are 11 tests.
 - **Web research crawler:** parallel workers, a delay for each site, robots.txt checks and a written report.
 - **Data forecasting platform:** about 965,000 match records, tested on hidden seasons, with 135 automated tests.
 
-**Want to see more of one?** [Ask here](https://github.com/DevSlade/DevSlade/issues/new?template=code-request.yml) and tell me which.
+**Want to see more of one?** [Ask here](https://github.com/LogicalCapybara/LogicalCapybara/issues/new?template=code-request.yml) and tell me which.
 
 ## License
 
